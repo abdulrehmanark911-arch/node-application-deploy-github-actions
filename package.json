@@ -1,0 +1,27 @@
+{
+  "name": "github-action-jenkins",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdulrehmanark911-arch/github-action-jenkins.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abdulrehmanark911-arch/github-action-jenkins/issues"
+  },
+  "homepage": "https://github.com/abdulrehmanark911-arch/github-action-jenkins#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6"
+  }
+}
